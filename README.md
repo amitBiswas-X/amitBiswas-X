@@ -99,7 +99,7 @@ A healthcare platform designed to connect patients and doctors while providing A
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
@@ -115,37 +115,29 @@ A healthcare platform designed to connect patients and doctors while providing A
 
 ---
 
-## 📈 Contribution Activity
+## 🌌 DEVELOPER PHILOSOPHY
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=amitBiswas-X&bg_color=0d1117&color=00f7ff&line=7b2ff7&point=ffffff&area=true&hide_border=true"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="100%"/>
+
+<br/><br/>
+
+### ⚡ THINK BIG. CODE SMART. BUILD THE FUTURE.
+
+`[ AI ]` → `[ INNOVATION ]` → `[ IMPACT ]`
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amitBiswas-X/amitBiswas-X/output/snake.svg" alt="Contribution Snake Animation" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:090979,100:020024&height=120&section=footer"/>
 
-</div>
+### 💫 Thanks for visiting my digital universe!
 
----
-
-<div align="center">
-
-### 💫 Let's Build Something Amazing
-
-**"Turning ideas into reality through code and innovation."**
-
-<br/>
-
-<a href="https://github.com/amitBiswas-X">
-<img src="https://img.shields.io/badge/Follow%20Me%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**⭐ If you find my projects interesting, consider giving them a star!**
 
 </div>
 
