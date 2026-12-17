@@ -111,7 +111,7 @@ A healthcare platform designed to connect patients and doctors while providing A
 
 *Learning, building, and improving one day at a time.*
 
-<img src="https://raw.githubusercontent.com/amitBiswas-X/amitBiswas-X/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
+
 
 <br/>
 
