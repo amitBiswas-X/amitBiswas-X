@@ -25,12 +25,13 @@
 
 <img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 🎓 Computer Science & Engineering Student
-- 🤖 Exploring Artificial Intelligence
-- 🧠 Learning Python, ML & Deep Learning
-- 🚀 Building real-world projects
-- 🌱 Improving my engineering skills every day
-- 🎯 Goal: Become a skilled AI Engineer
+I am a **Computer Science & Engineering undergraduate** passionate about **Full-Stack Development, Artificial Intelligence, and Data Analytics**. I enjoy designing scalable applications, solving complex problems, and transforming data into meaningful insights.
+
+- 💻 **Full-Stack Development:** Building responsive web applications with a focus on clean architecture, efficient backend systems, database management, and secure application design.
+- 📊 **Data Science & Analytics:** Exploring data analysis, data visualization, and data-driven insights using **Python, Pandas, NumPy, SQL, and Excel**.
+- 🧠 **Problem Solving:** Strengthening my foundation in **Data Structures & Algorithms** through C++ and Python.
+- 🤖 **AI & Machine Learning:** Developing my understanding of intelligent systems and machine learning to create innovative, data-driven solutions.
+- 🎯 **Career Goal:** Bridging software engineering, data analytics, and AI to build impactful and scalable technology solutions.
 
 <br clear="right"/>
 
