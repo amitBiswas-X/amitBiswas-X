@@ -5,10 +5,6 @@
 ### CSE Student | Aspiring AI Engineer
 
 
-
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=750&lines=CSE+Student+%7C+Aspiring+AI+Engineer;Artificial+Intelligence+%7C+Machine+Learning;Python+Developer+%7C+Problem+Solver;Building+Intelligent+Systems+%F0%9F%A4%96;Code.+Learn.+Innovate.+Repeat." />
-
 <br/>
 
 <a href="https://github.com/amitBiswas-X">
