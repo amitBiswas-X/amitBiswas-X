@@ -91,16 +91,16 @@ A healthcare platform designed to connect patients and doctors while providing A
 *AI-generated health insights are intended to support, not replace, professional medical diagnosis.*
 
 ---
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=amitBiswas-X&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amit-X&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitBiswas-X&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 
 </div>
+
 
 ---
 ## 🐍 My Contribution Journey
