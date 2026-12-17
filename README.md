@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi 👋, Amit Biswas
+# Hi 👋, I'm Amit Biswas
 
-### CSE Student | Aspiring AI Engineer 
+### CSE Student | Aspiring AI Engineer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Learning+Artificial+Intelligence;Building+with+Python;Exploring+Machine+Learning;Turning+Ideas+Into+Code" />
 
@@ -36,7 +36,45 @@
 
 ## 🚀 Featured Projects
 
-<!-- Add your projects here -->
+### 🚆 RailSheba 2.0
+**Smart Railway Service Platform**
+
+A modern railway service platform designed to improve passenger experiences through intelligent features.
+
+- 📍 Real-time train tracking and ETA
+- 🎫 QR-based ticket verification
+- 🍱 Smart onboard food ordering
+- 📢 Complaint and feedback management
+- 🗺️ Journey tracking and station information
+
+---
+
+### 🌱 Greenhouse Automatic Control System
+**Smart Agriculture | IoT | Automation**
+
+An automated greenhouse system designed to monitor and control environmental conditions through a mobile application.
+
+- 🌡️ Temperature and humidity monitoring
+- 💧 Automated irrigation system
+- 🌿 Smart plant environment management
+- 📱 Mobile app-based monitoring and control
+- ⚙️ Automated environmental control for plant growth
+
+---
+
+### 🩺 Pulse Engine
+**AI-Powered Healthcare Platform**
+
+A healthcare platform designed to connect patients and doctors while providing AI-assisted health insights.
+
+- 👨‍⚕️ Connect patients with doctors
+- 🧠 AI-assisted disease identification
+- 📄 AI feedback based on submitted prescriptions
+- 🏥 Discover and view upcoming health camps
+- 💊 Prescription submission and analysis
+- 🤝 Improve accessibility to healthcare services
+
+*AI-generated health insights are intended to support, not replace, professional medical diagnosis.*
 
 ---
 
@@ -61,6 +99,3 @@
 ### 💫 "Consistency beats talent when talent doesn't work hard."
 
 </div>
-
-
-now add features projects railsheba2.0,Greenhouse Automatic controlled sytem through app , a medical project named pulse engine that connect paitients and doctor and identy dieses and can feed back by Ai by submit prescribtion and can see health camp
