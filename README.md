@@ -3,7 +3,7 @@
 
 # Amit Biswas
 
-### CSE Student | Full-Stack Developer | Aspiring AI Engineer
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Exploring+Artificial+Intelligence;Data+Science+%26+Analytics;Building+Scalable+Solutions;Code+%7C+Learn+%7C+Innovate" />
 
