@@ -1,6 +1,3 @@
-# Amit-X
-
-
 <div align="center">
 
 # Hi 👋, Amit Biswas
