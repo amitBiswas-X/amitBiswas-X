@@ -31,71 +31,90 @@ I am a **Computer Science & Engineering undergraduate** passionate about **Full-
 
 ---
 
-## ⚡ Tech Stack & Technologies
+
+
+## ⚡ TECH ARSENAL
 
 <div align="center">
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js&theme=dark" />
 
-### 🌐 Web Development
+### 🧠 AI & Data Science
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" />
 
-### 📊 Data Science & Database
+### 🛠️ Development Tools
 
-<img src="https://skillicons.dev/icons?i=python,mysql,mongodb&theme=dark"/>
-
-### 🛠️ Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,linux&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
+
+<div align="center">
 
 ### 🚆 RailSheba 2.0
-**Smart Railway Service Platform**
+#### Smart Railway Service Platform
+
+<img src="https://img.shields.io/badge/Smart-Transportation-00D4FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Project-System%20Design-7B2FF7?style=flat-square"/>
+
+</div>
 
 A modern railway service platform designed to improve passenger experiences through intelligent digital services.
 
-- 📍 Real-time train tracking and ETA
+- 📍 Real-time train tracking & ETA
 - 🎫 QR-based ticket verification
 - 🍱 Smart onboard food ordering
-- 📢 Complaint and feedback management
-- 🗺️ Journey tracking and station information
+- 📢 Complaint & feedback management
+- 🗺️ Journey tracking & station information
 
 ---
+
+<div align="center">
 
 ### 🌱 Greenhouse Automatic Control System
-**Smart Agriculture | IoT | Automation**
+#### Smart Agriculture | IoT | Automation
 
-An automated greenhouse system designed to monitor and control environmental conditions through a mobile application.
+<img src="https://img.shields.io/badge/Smart-Agriculture-00FF9C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Technology-IoT-00D4FF?style=flat-square"/>
 
-- 🌡️ Temperature and humidity monitoring
-- 💧 Automated irrigation system
+</div>
+
+An automated greenhouse system designed to monitor and control environmental conditions.
+
+- 🌡️ Temperature & humidity monitoring
+- 💧 Automated irrigation
 - 🌿 Smart plant environment management
-- 📱 Mobile app-based monitoring and control
-- ⚙️ Automated environmental control for plant growth
+- 📱 Mobile app-based monitoring
+- ⚙️ Automated environmental control
 
 ---
 
+<div align="center">
+
 ### 🩺 Pulse Engine
-**AI-Powered Healthcare Platform**
+#### AI-Powered Healthcare Platform
 
-A healthcare platform designed to connect patients and doctors while providing AI-assisted health insights.
+<img src="https://img.shields.io/badge/AI-Healthcare-FF4D6D?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Healthcare%20Accessibility-7B2FF7?style=flat-square"/>
 
-- 👨‍⚕️ Connect patients with doctors
+</div>
+
+A healthcare platform connecting patients and doctors with AI-assisted health insights.
+
+- 👨‍⚕️ Patient-doctor connectivity
 - 🧠 AI-assisted disease identification
-- 📄 AI feedback based on submitted prescriptions
-- 🏥 Discover upcoming health camps
-- 💊 Prescription submission and analysis
-- 🤝 Improve accessibility to healthcare services
+- 📄 AI feedback on prescriptions
+- 🏥 Health camp discovery
+- 💊 Prescription submission & analysis
+- 🤝 Improved healthcare accessibility
 
-> AI-generated health insights are intended to support, not replace, professional medical diagnosis.
+> ⚠️ AI insights are intended to support, not replace, professional medical diagnosis.
 
 ---
 
